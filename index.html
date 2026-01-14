@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prô Ale - Fazendo Arte | Produtos Personalizados</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🎨</span>
+                <div class="logo-text">
+                    <h1>Prô Ale</h1>
+                    <span>Fazendo Arte</span>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#produtos">Produtos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <button class="cart-btn" id="cartBtn">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Produtos feitos com <span class="highlight">carinho</span> e <span class="highlight">dedicação</span></h2>
+            <p>Personalizados de acordo com seu gosto, entregando um produto único e especial!</p>
+            <a href="#produtos" class="btn btn-primary">Ver Produtos</a>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="produtos">
+        <div class="container">
+            <h2 class="section-title">Nossos Produtos</h2>
+            <p class="section-subtitle">Todos personalizáveis com seu nome e tema favorito!</p>
+            
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="chaveiros">Chaveiros</button>
+                <button class="filter-btn" data-category="cadernos">Cadernos</button>
+                <button class="filter-btn" data-category="agendas">Agendas</button>
+                <button class="filter-btn" data-category="acessorios">Acessórios</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-card">
+                <span class="feature-icon">✨</span>
+                <h3>Personalizado</h3>
+                <p>Escolha seu tema e adicione seu nome</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">💝</span>
+                <h3>Feito com Amor</h3>
+                <p>Cada produto é único e especial</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">🌟</span>
+                <h3>Alta Qualidade</h3>
+                <p>Materiais premium e acabamento impecável</p>
+            </div>
+            <div class="feature-card">
+                <span class="feature-icon">📦</span>
+                <h3>Entrega Cuidadosa</h3>
+                <p>Embalagem especial para seu pedido</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-content">
+                <h2>Sobre a Prô Ale</h2>
+                <p>Os nossos produtos são feitos com muito carinho e dedicação, personalizados de acordo com seu gosto, entregando um produto único e especial!</p>
+                <p>Trabalhamos com materiais de alta qualidade como laminação BOPP (brilho, fosco e holográfico), encadernação wire-o, blocagem e argola articulada.</p>
+                <div class="about-badges">
+                    <span class="badge">🎨 Feito à mão</span>
+                    <span class="badge">💖 Com amor</span>
+                    <span class="badge">⭐ Qualidade garantida</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">Tire suas dúvidas ou faça seu pedido personalizado!</p>
+            <div class="contact-options">
+                <a href="#" class="contact-card whatsapp">
+                    <span class="contact-icon">📱</span>
+                    <h3>WhatsApp</h3>
+                    <p>Fale conosco</p>
+                </a>
+                <a href="#" class="contact-card instagram">
+                    <span class="contact-icon">📷</span>
+                    <h3>Instagram</h3>
+                    <p>@proale.fazendoarte</p>
+                </a>
+                <a href="#" class="contact-card email">
+                    <span class="contact-icon">✉️</span>
+                    <h3>E-mail</h3>
+                    <p>contato@proale.com</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <button class="close-cart" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be loaded via JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">R$ 0,00</span>
+            </div>
+            <button class="btn btn-primary btn-checkout" id="checkoutBtn">
+                Finalizar Pedido via WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Product Modal -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="product-modal" id="productModal">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div class="modal-content">
+            <div class="modal-image" id="modalImage"></div>
+            <div class="modal-info">
+                <span class="modal-category" id="modalCategory"></span>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <div class="modal-details" id="modalDetails"></div>
+                <div class="modal-price" id="modalPrice"></div>
+                <div class="modal-actions">
+                    <div class="quantity-selector">
+                        <button class="qty-btn" id="qtyMinus">−</button>
+                        <span class="qty-value" id="qtyValue">1</span>
+                        <button class="qty-btn" id="qtyPlus">+</button>
+                    </div>
+                    <button class="btn btn-primary btn-add-cart" id="addToCartBtn">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" id="mobileMenuClose">✕</button>
+        <nav class="mobile-nav">
+            <a href="#produtos">Produtos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🎨</span>
+                    <span>Prô Ale - Fazendo Arte</span>
+                </div>
+                <p>Produtos personalizados feitos com amor ❤️</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Prô Ale - Fazendo Arte. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-message" id="toastMessage">Produto adicionado ao carrinho!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
